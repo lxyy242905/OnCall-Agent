@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat -ano)",
+      "Bash(findstr \"9900\")",
+      "Bash(D:/maven/apache-maven-3.9.4/bin/mvn compile *)",
+      "Bash(cd \"D:/OnCall Agent/SuperBizAgent-java-release-2026-01-02/SuperBizAgent-release-2026-01-02\")",
+      "Bash(export DASHSCOPE_API_KEY=sk-11d5b6995f994187bb779c33f37962fb)",
+      "Bash(export JAVA_HOME=\"C:/Program Files/Java/java17\")",
+      "Bash(D:/maven/apache-maven-3.9.4/bin/mvn spring-boot:run -DskipTests)"
+    ]
+  }
+}
